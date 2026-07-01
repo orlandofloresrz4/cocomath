@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="MathCharacterView">
+        <attr name="characterType" format="string" />
+        <attr name="characterColor" format="color" />
+        <attr name="animationEnabled" format="boolean" />
+        <attr name="isMainCharacter" format="boolean" />
+    </declare-styleable>
+</resources>

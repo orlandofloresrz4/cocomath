@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Fondo principal -->
+    <color name="bg_primary">#F6F4F8</color>
+
+    <!-- Blanco y negro -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#1F2937</color>
+    <color name="text_primary">#1F2937</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="text_hint">#B0A0C0</color>
+
+    <!-- Morado institucional premium -->
+    <color name="purple_deep">#4A148C</color>
+    <color name="purple_primary">#5A2D91</color>
+    <color name="purple_mid">#7E57C2</color>
+    <color name="purple_light">#B39DDB</color>
+    <color name="purple_pale">#EDE7F6</color>
+    <color name="purple_label">#5A2D91</color>
+    <color name="purple_surface">#F3E8FF</color>
+
+    <!-- Superficies y bordes -->
+    <color name="surface_card">#FFFFFF</color>
+    <color name="stroke_card">#7E57C2</color>
+    <color name="divider_purple">#7E57C2</color>
+
+    <!-- Botones -->
+    <color name="btn_primary_bg">#5A2D91</color>
+    <color name="btn_primary_text">#FFFFFF</color>
+    <color name="btn_ripple">#7E57C2</color>
+    <color name="btn_outline_stroke">#7E57C2</color>
+    <color name="btn_option_bg">#7C4DFF</color>
+
+    <!-- Feedback -->
+    <color name="correct">#22C55E</color>
+    <color name="incorrect">#EF4444</color>
+    <color name="gold">#FFD700</color>
+    <color name="success">#22C55E</color>
+    <color name="error">#EF4444</color>
+
+    <!-- Bottom nav -->
+    <color name="nav_active">#5A2D91</color>
+    <color name="nav_inactive">#9E9E9E</color>
+    <color name="nav_bg">#FFFFFF</color>
+
+    <!-- Owl -->
+    <color name="owl_body">#5A2D91</color>
+    <color name="owl_head">#7E57C2</color>
+    <color name="owl_ear">#4A148C</color>
+    <color name="owl_eye">#1F2937</color>
+    <color name="owl_beak">#FF8F00</color>
+    <color name="owl_chest">#EDE7F6</color>
+    <color name="owl_glasses">#FFD700</color>
+
+    <!-- Legacy - referenced by existing code and drawables -->
+    <color name="purple_gradient_start">#5A2D91</color>
+    <color name="purple_gradient_end">#4A148C</color>
+    <color name="glass_gradient_start">#1A5A2D91</color>
+    <color name="glass_gradient_end">#1A4A148C</color>
+    <color name="bg_login">#F6F4F8</color>
+    <color name="text_gray">#6B7280</color>
+    <color name="uppue_purple_main">#4A148C</color>
+    <color name="neonRed">#EF4444</color>
+    <color name="errorBg">#3A1B1B</color>
+</resources>

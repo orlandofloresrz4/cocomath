@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/particle1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="x²"
+        android:textSize="24sp"
+        android:textColor="#22D3EE"
+        android:alpha="0.7"
+        android:layout_marginStart="30dp"
+        android:layout_marginTop="50dp"/>
+
+    <TextView
+        android:id="@+id/particle2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="π"
+        android:textSize="28sp"
+        android:textColor="#FBBF24"
+        android:alpha="0.6"
+        android:layout_gravity="end"
+        android:layout_marginEnd="50dp"
+        android:layout_marginTop="90dp"/>
+
+    <TextView
+        android:id="@+id/particle3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="√"
+        android:textSize="26sp"
+        android:textColor="#22C55E"
+        android:alpha="0.65"
+        android:layout_marginStart="120dp"
+        android:layout_marginTop="180dp"/>
+
+    <TextView
+        android:id="@+id/particle4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Σ"
+        android:textSize="30sp"
+        android:textColor="#A855F7"
+        android:alpha="0.55"
+        android:layout_gravity="end"
+        android:layout_marginEnd="90dp"
+        android:layout_marginTop="240dp"/>
+
+    <TextView
+        android:id="@+id/particle5"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="1"
+        android:textSize="22sp"
+        android:textColor="#FDBA74"
+        android:alpha="0.7"
+        android:layout_marginStart="50dp"
+        android:layout_marginTop="340dp"/>
+
+    <TextView
+        android:id="@+id/particle6"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="x"
+        android:textSize="24sp"
+        android:textColor="#60A5FA"
+        android:alpha="0.6"
+        android:layout_gravity="end"
+        android:layout_marginEnd="30dp"
+        android:layout_marginTop="400dp"/>
+
+    <TextView
+        android:id="@+id/particle7"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="÷"
+        android:textSize="22sp"
+        android:textColor="#F472B6"
+        android:alpha="0.5"
+        android:layout_marginStart="180dp"
+        android:layout_marginTop="60dp"/>
+
+    <TextView
+        android:id="@+id/particle8"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="="
+        android:textSize="26sp"
+        android:textColor="#34D399"
+        android:alpha="0.5"
+        android:layout_gravity="end"
+        android:layout_marginEnd="140dp"
+        android:layout_marginTop="150dp"/>
+
+    <TextView
+        android:id="@+id/particle9"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="%"
+        android:textSize="20sp"
+        android:textColor="#818CF8"
+        android:alpha="0.55"
+        android:layout_marginStart="80dp"
+        android:layout_marginTop="440dp"/>
+
+    <TextView
+        android:id="@+id/particle10"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="∞"
+        android:textSize="26sp"
+        android:textColor="#E879F9"
+        android:alpha="0.5"
+        android:layout_gravity="end"
+        android:layout_marginEnd="120dp"
+        android:layout_marginTop="350dp"/>
+
+    <TextView
+        android:id="@+id/particle11"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="α"
+        android:textSize="22sp"
+        android:textColor="#FBBF24"
+        android:alpha="0.45"
+        android:layout_marginStart="160dp"
+        android:layout_marginTop="300dp"/>
+
+    <TextView
+        android:id="@+id/particle12"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="β"
+        android:textSize="22sp"
+        android:textColor="#22D3EE"
+        android:alpha="0.5"
+        android:layout_gravity="end"
+        android:layout_marginEnd="160dp"
+        android:layout_marginTop="440dp"/>
+
+    <TextView
+        android:id="@+id/particle13"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="∫"
+        android:textSize="28sp"
+        android:textColor="#A855F7"
+        android:alpha="0.45"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="230dp"/>
+
+    <TextView
+        android:id="@+id/particle14"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="θ"
+        android:textSize="22sp"
+        android:textColor="#22C55E"
+        android:alpha="0.5"
+        android:layout_gravity="end"
+        android:layout_marginEnd="20dp"
+        android:layout_marginTop="300dp"/>
+
+    <TextView
+        android:id="@+id/particle15"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="+"
+        android:textSize="24sp"
+        android:textColor="#FDBA74"
+        android:alpha="0.6"
+        android:layout_marginStart="90dp"
+        android:layout_marginTop="120dp"/>
+
+    <TextView
+        android:id="@+id/particle16"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Δ"
+        android:textSize="24sp"
+        android:textColor="#60A5FA"
+        android:alpha="0.5"
+        android:layout_gravity="end"
+        android:layout_marginEnd="180dp"
+        android:layout_marginTop="500dp"/>
+
+    <TextView
+        android:id="@+id/particle17"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="∑"
+        android:textSize="26sp"
+        android:textColor="#E879F9"
+        android:alpha="0.45"
+        android:layout_marginStart="40dp"
+        android:layout_marginTop="500dp"/>
+
+    <TextView
+        android:id="@+id/particle18"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="≠"
+        android:textSize="24sp"
+        android:textColor="#F472B6"
+        android:alpha="0.45"
+        android:layout_gravity="end"
+        android:layout_marginEnd="70dp"
+        android:layout_marginTop="500dp"/>
+
+</FrameLayout>

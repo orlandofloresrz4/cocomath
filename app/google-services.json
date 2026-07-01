@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "873431666309",
+    "project_id": "cocomath-29ab8",
+    "storage_bucket": "cocomath-29ab8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:873431666309:android:6e255c001e5fcce7ae23ec",
+        "android_client_info": {
+          "package_name": "com.example.cocomath"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBbzOk3PzhURAzkrWeo2XmwdY73ewfgWJ8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:873431666309:android:7dfab469539f6cedae23ec",
+        "android_client_info": {
+          "package_name": "com.example.cocomath.activities"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBbzOk3PzhURAzkrWeo2XmwdY73ewfgWJ8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.CocoMath" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#B39DDB</item>
+        <item name="colorOnPrimary">#1F2937</item>
+        <item name="colorPrimaryContainer">#4A148C</item>
+        <item name="colorOnPrimaryContainer">#EDE7F6</item>
+        <item name="colorSecondary">#7E57C2</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">#5A2D91</item>
+        <item name="colorOnSecondaryContainer">#EDE7F6</item>
+        <item name="android:colorBackground">#1A1A2E</item>
+        <item name="colorOnBackground">#EDE7F6</item>
+        <item name="colorSurface">#2D2D44</item>
+        <item name="colorOnSurface">#EDE7F6</item>
+        <item name="colorSurfaceVariant">#3D3D5C</item>
+        <item name="colorOnSurfaceVariant">#B39DDB</item>
+        <item name="colorError">#EF4444</item>
+        <item name="android:statusBarColor">#1A1A2E</item>
+        <item name="android:navigationBarColor">#1A1A2E</item>
+    </style>
+</resources>

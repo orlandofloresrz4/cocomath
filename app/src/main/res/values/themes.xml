@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.CocoMath" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#5A2D91</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#F3E8FF</item>
+        <item name="colorOnPrimaryContainer">#4A148C</item>
+        <item name="colorSecondary">#7E57C2</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">#EDE7F6</item>
+        <item name="colorOnSecondaryContainer">#4A148C</item>
+        <item name="colorTertiary">#B39DDB</item>
+        <item name="colorOnTertiary">#1F2937</item>
+        <item name="android:colorBackground">#F6F4F8</item>
+        <item name="colorOnBackground">#1F2937</item>
+        <item name="colorSurface">#FFFFFF</item>
+        <item name="colorOnSurface">#1F2937</item>
+        <item name="colorSurfaceVariant">#F3E8FF</item>
+        <item name="colorOnSurfaceVariant">#5A2D91</item>
+        <item name="colorOutline">#7E57C2</item>
+        <item name="colorError">#EF4444</item>
+        <item name="android:statusBarColor">#F6F4F8</item>
+        <item name="android:navigationBarColor">#FFFFFF</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <style name="Theme.CocoMath" parent="Base.Theme.CocoMath" />
+
+    <style name="Theme.CocoMath.Splash" parent="Theme.CocoMath">
+        <item name="android:windowBackground">@drawable/bg_gradient_splash</item>
+    </style>
+
+    <style name="BottomNavText" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:textSize">11sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:letterSpacing">0.03</item>
+    </style>
+
+    <style name="BottomNavActiveIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">#F3E8FF</item>
+    </style>
+
+    <style name="CardPremium" parent="Widget.Material3.CardView.Filled">
+        <item name="cardCornerRadius">24dp</item>
+        <item name="cardElevation">8dp</item>
+        <item name="strokeColor">#EDE7F6</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="contentPadding">0dp</item>
+    </style>
+
+    <style name="ButtonPremium" parent="Widget.Material3.Button">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.03</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="backgroundTint">#5A2D91</item>
+        <item name="rippleColor">#B39DDB</item>
+    </style>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:pathData="M0,0 L0,200 C100,150 200,50 300,0 Z"
+        android:fillColor="@color/purple_primary"
+        android:fillAlpha="0.3"/>
+</shape>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CocoMath</string>
+    <string name="login_title">INICIAR SESI\u00D3N</string>
+    <string name="register_title">REGISTRARSE</string>
+    <string name="email_hint">Correo electr\u00F3nico</string>
+    <string name="password_hint">Contrase\u00F1a</string>
+    <string name="name_hint">Nombre de usuario</string>
+    <string name="forgot_password">\u00BFOlvidaste tu contrase\u00F1a?</string>
+    <string name="toggle_login">\u00BFSeguro tienes cuenta? Inicia sesi\u00F3n</string>
+    <string name="toggle_register">\u00BFNo tienes cuenta? Reg\u00EDstrate</string>
+    <string name="exam_title">EXAMEN DIAGN\u00D3STICO</string>
+    <string name="home_title">COCOMATH</string>
+    <string name="store_title">TIENDA</string>
+    <string name="profile_title">PERFIL</string>
+</resources>

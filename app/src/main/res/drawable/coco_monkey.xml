@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Body -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M60,15C34,15 13,36 13,62s21,47 47,47 47,-21 47,-47 -21,-47 -47,-47z"/>
+
+    <!-- Shadow body -->
+    <path
+        android:fillColor="#E6C200"
+        android:pathData="M60,20C37,20 18,39 18,62s19,42 42,42 42,-19 42,-42 -19,-42 -42,-42z"/>
+
+    <!-- Left arm -->
+    <path
+        android:strokeColor="#FFD700"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M18,55L4,40"/>
+
+    <!-- Right arm -->
+    <path
+        android:strokeColor="#FFD700"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M102,55L116,40"/>
+
+    <!-- Left leg -->
+    <path
+        android:strokeColor="#FFD700"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M38,95L28,115"/>
+
+    <!-- Right leg -->
+    <path
+        android:strokeColor="#FFD700"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M82,95L92,115"/>
+
+    <!-- Left eye white -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M42,52A8,8 0,1,1 42,51.99z"/>
+    <!-- Right eye white -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M78,52A8,8 0,1,1 78,51.99z"/>
+
+    <!-- Left pupil -->
+    <path
+        android:fillColor="#0D0D2B"
+        android:pathData="M44,52A4,4 0,1,1 44,51.99z"/>
+    <!-- Right pupil -->
+    <path
+        android:fillColor="#0D0D2B"
+        android:pathData="M80,52A4,4 0,1,1 80,51.99z"/>
+
+    <!-- Smile -->
+    <path
+        android:strokeColor="#0D0D2B"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M42,70Q60,88 78,70"/>
+
+</vector>

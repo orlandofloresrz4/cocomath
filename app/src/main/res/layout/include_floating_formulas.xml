@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/formula1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="x + 5 = 12"
+        android:textColor="#223B82F6"
+        android:textSize="18sp"
+        android:layout_marginStart="24dp"
+        android:layout_marginTop="60dp"/>
+
+    <TextView
+        android:id="@+id/formula2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="\u03C0r\u00B2"
+        android:textColor="#228B5CF6"
+        android:textSize="20sp"
+        android:layout_gravity="end"
+        android:layout_marginEnd="24dp"
+        android:layout_marginTop="120dp"/>
+
+    <TextView
+        android:id="@+id/formula3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="x\u00B2 - 4 = 0"
+        android:textColor="#22FBBF24"
+        android:textSize="16sp"
+        android:layout_marginStart="48dp"
+        android:layout_marginTop="200dp"/>
+
+    <TextView
+        android:id="@+id/formula4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="E = mc\u00B2"
+        android:textColor="#22FF6B9D"
+        android:textSize="22sp"
+        android:layout_gravity="end"
+        android:layout_marginEnd="40dp"
+        android:layout_marginTop="280dp"/>
+</FrameLayout>
